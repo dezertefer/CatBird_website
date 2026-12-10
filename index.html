@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CatBird | Unmanned Aircraft Systems</title>
+<meta name="claude:search" content="A one-page website for a UAV engineering company. A dark hero with an aircraft photo, a tabbed list of six engineering services, a mosaic gallery of project photos with captions, a short company section with team names, and a contact footer. Black, white and orange with condensed uppercase headings.">
+<meta name="description" content="CatBird develops, tests and applies unmanned aircraft systems: aerodynamics, CAD and load analysis, electronics, embedded software, systems integration and production.">
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a href="#top" class="brand"><img alt="CatBird" src="assets/cropped-logo8.png"></a>
+<nav><a href="#services">Services</a><a href="#projects">Projects</a><a href="#about">About</a><a class="cta" href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap hero-in">
+<div class="hero-text">
+<p class="kicker">Unmanned aircraft systems</p>
+<h1>Development, testing and application of UAVs</h1>
+<p class="lead">We carry out the full development cycle of an unmanned system, from aerodynamic design and electronics to production and flight testing, to the customer's requirements.</p>
+<div class="actions"><a class="btn primary" href="#services">Services</a><a class="btn" href="#projects">Projects</a></div>
+</div>
+<img class="hero-img" src="assets/hero-twin.webp" alt="CatBird twin-motor fixed-wing unmanned aircraft">
+</div></section>
+
+<section class="wrap block" id="services">
+<h2>Services</h2>
+<div class="tabs">
+<div class="tablist" role="tablist" aria-label="Services">
+<button role="tab" aria-selected="true" aria-controls="s1" id="t1"><span>01</span>Aerodynamic design and analysis</button>
+<button role="tab" aria-selected="false" aria-controls="s2" id="t2" tabindex="-1"><span>02</span>CAD design and load analysis</button>
+<button role="tab" aria-selected="false" aria-controls="s3" id="t3" tabindex="-1"><span>03</span>Electronic design</button>
+<button role="tab" aria-selected="false" aria-controls="s4" id="t4" tabindex="-1"><span>04</span>Embedded software development</button>
+<button role="tab" aria-selected="false" aria-controls="s5" id="t5" tabindex="-1"><span>05</span>Unmanned systems integration</button>
+<button role="tab" aria-selected="false" aria-controls="s6" id="t6" tabindex="-1"><span>06</span>UAV and drone production</button>
+</div>
+<div class="panels">
+
+<article class="panel" role="tabpanel" id="s1" aria-labelledby="t1">
+<img src="assets/analysis.webp" class="fit" alt="CFD pressure distribution on a twin-motor airframe">
+<h3>Aerodynamic design and analysis</h3>
+<p>The CatBird team has extensive experience in studying the aerodynamic properties of drones, airplanes, propellers and other objects. After the software analysis we can test prototypes in the air at 1:1 scale or smaller, with onboard recording of velocity, acceleration, oscillation and altitude, before production and mold making begin.</p>
+<ul><li>Design from scratch around the client's requirements and internal components</li><li>Center of gravity and center of pressure</li><li>Drag coefficient at various angles of attack</li><li>Comparative analysis of wing profiles</li><li>Propeller and thrust calculation</li><li>Optimization of existing designs</li></ul>
+</article>
+
+<article class="panel" role="tabpanel" id="s2" aria-labelledby="t2" hidden>
+<img loading="lazy" src="assets/svc-engine.webp" class="fit" alt="CAD assembly of an engine installation">
+<h3>CAD design and load analysis</h3>
+<p>We help customers with new product design, from 3D CAD and rapid prototyping through to production. We prepare the drawings, calculations and studies of every component needed for a prototype. Our goal is not to sell drawings or molds, but to deliver a working vehicle that can be produced at industrial quality.</p>
+<ul><li>Composite materials</li><li>Molds</li><li>Plastic injection</li><li>Aluminum parts production</li><li>3D printing</li><li>CNC machining</li></ul>
+</article>
+
+<article class="panel" role="tabpanel" id="s3" aria-labelledby="t3" hidden>
+<img loading="lazy" src="assets/board.webp" alt="Custom circuit board with an ARM microcontroller">
+<h3>Electronic design</h3>
+<p>We provide a complete cycle of electronics design, from the selection of components to PCB assembly and testing, and deliver a product that is ready for manufacturing. Our engineers have experience with electronics for harsh operating conditions: extreme temperatures, vibration from gas engines, humidity, shock, dust and sand.</p>
+<ul><li>Flight controllers and payload electronics</li><li>Triggers, emergency and parachute systems</li><li>Payload release hardware</li><li>Radio links for UAV control and communication</li><li>Lithium battery packs and chargers</li><li>Digital and analog design</li></ul>
+</article>
+
+<article class="panel" role="tabpanel" id="s4" aria-labelledby="t4" hidden>
+<img loading="lazy" src="assets/svc-mcu.webp" alt="STM32 microcontroller on a flight controller board">
+<h3>Embedded software development</h3>
+<p>We design, write and test software for embedded systems, from bootloader to user interface, in C and C++ on RTOS and Linux. Knowing the algorithms of the flight controller and the physics of flight lets us build aircraft that use only the resources they need, which gives them higher endurance.</p>
+<ul><li>Firmware and device drivers for STM32, ESP32, Atmel and others</li><li>Board support packages for Linux, Android and RTOS</li><li>RTOS and non-OS firmware</li><li>Software for single-board computers</li><li>Object avoidance, recognition and tracking</li><li>Ground control applications</li></ul>
+</article>
+
+<article class="panel" role="tabpanel" id="s5" aria-labelledby="t5" hidden>
+<img loading="lazy" src="assets/svc-gimbal.webp" alt="Camera gimbal installed under a multirotor">
+<h3>Unmanned systems integration</h3>
+<p>We bring the autopilot, payload, data links and ground control together into one working system and verify it in flight. Experience with dissimilar unmanned systems lets us build flexible and fault-tolerant solutions for each customer.</p>
+<ul><li>ArduPilot and PX4 setup and tuning</li><li>Payload and gimbal integration</li><li>MAVLink telemetry and video links</li><li>Ground control stations</li><li>Flight testing and log analysis</li></ul>
+</article>
+
+<article class="panel" role="tabpanel" id="s6" aria-labelledby="t6" hidden>
+<img loading="lazy" src="assets/mold.webp" alt="Fuselage mold halves made in the CatBird workshop">
+<h3>UAV and drone production</h3>
+<p>We produce airframes, molds, electronics, assemblies and payloads in our own workshop. Our team is familiar with a wide range of production methods, which lets us choose the best fit for each design.</p>
+<ul><li>Composite wings and parts: carbon fiber, glass fiber, balsa, plywood, EPP</li><li>Mold design and manufacturing</li><li>CNC machining and 3D printing</li><li>PCB assembly</li><li>Final assembly and flight check</li></ul>
+</article>
+
+</div></div>
+</section>
+
+<section class="band" id="projects"><div class="wrap block">
+<div class="phead"><h2>Projects</h2><p>Aircraft, ground equipment and flights from our own work.</p></div>
+<div class="mosaic">
+<figure class="w2"><img loading="lazy" src="assets/p-twin.webp" alt="Sunkar 4M twin-motor fixed-wing UAV"><figcaption><strong>Sunkar 4M</strong>Twin-motor fixed-wing UAV</figcaption></figure>
+<figure><img loading="lazy" src="assets/wing.webp" alt="Render of the CatBird flying wing"><figcaption><strong>CatBird flying wing</strong>Aerodynamic design</figcaption></figure>
+<figure><img loading="lazy" src="assets/p-airhive.webp" alt="White Airhive quadcopter with ring propeller guards on grass"><figcaption><strong>Airhive</strong>Quadcopter platform</figcaption></figure>
+<figure class="w2"><img loading="lazy" src="assets/p-field.webp" alt="Hand launch of an aircraft during a field test"><figcaption><strong>Field testing</strong>Hand-launched aircraft</figcaption></figure>
+<figure class="w2"><img loading="lazy" src="assets/p-aerial.webp" alt="Aerial photograph of a water treatment site"><figcaption><strong>Aerial survey</strong>Imagery from a survey flight</figcaption></figure>
+<figure><img loading="lazy" src="assets/station.webp" alt="Portable ground control station"><figcaption><strong>Ground control station</strong>Hardware and software</figcaption></figure>
+</div>
+</div></section>
+
+<section class="wrap block about" id="about">
+<div>
+<h2>About us</h2>
+<p>CatBird is a company engaged in the development, testing and application of unmanned aircraft systems. It was founded in 2019 by three developers who set out to create high-quality, innovative and practical devices.</p>
+<p>The competence of our team in software, aerodynamics, mechanics, electronics and manufacturing allows us to conduct the full development cycle of an unmanned system, taking into account all customer requirements. Our developments have been used by the Department of Emergency Situations of Almaty for monitoring and localizing fires.</p>
+<ul class="people">
+<li><img loading="lazy" src="assets/team-danila.webp" alt=""><span><strong>Danila Drozdov</strong>Founder and CTO. Software, aerodynamics, CAD</span></li>
+<li><img loading="lazy" src="assets/team-eugen.webp" alt=""><span><strong>John Lyu</strong>Project manager. Mechanical and electrical engineer</span></li>
+<li><img loading="lazy" src="assets/team-yevgeniy.webp" alt=""><span><strong>Yevgeniy Volgin</strong>Mechanical engineer. Molds and CNC</span></li>
+</ul>
+</div>
+<figure class="teamshot"><img loading="lazy" src="assets/team.webp" alt="The CatBird team at an airfield"><figcaption>The CatBird team</figcaption></figure>
+</section>
+</main>
+
+<footer id="contact"><div class="wrap foot">
+<div><h2>Contact us</h2><p>Tell us about your project and we will reply with how we can help.</p></div>
+<a class="email" href="mailto:contact@catbird.pro">contact@catbird.pro</a>
+<div class="base"><img alt="CatBird" src="assets/cropped-logo8.png"><span>© 2026 CatBird</span></div>
+</div></footer>
+</body>
+</html>
